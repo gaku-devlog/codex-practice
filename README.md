@@ -1,12 +1,12 @@
-# Python Minimal Sample
+# Python 最小サンプル
 
-## Run
+## 実行方法
 
 ```bash
 python3 main.py
 ```
 
-Expected output:
+## 実行結果
 
 ```text
 Hello, Codex
